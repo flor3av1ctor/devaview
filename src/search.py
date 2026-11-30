@@ -22,6 +22,7 @@ n_items = {}        # n_items[max_cloud][year] = number of STAC items
 n_dates = {}        # n_dates[max_cloud][year] = number of different days
 tiles_by_year = {}  # tiles_by_year[year]      = set of MGRS tiles (at the highest threshold)
 baselines = {}      # baselines[year]          = set of processing baselines (at the highest threshold)
+offsets = {}        # offsets[year]        = set of boa_offset_applied values (at the highest threshold)
 
 for max_cloud in THRESHOLDS:
     n_items[max_cloud] = {}
@@ -32,16 +33,18 @@ for max_cloud in THRESHOLDS:
             collections=[S2_COLLECTION],
             intersects=aoi_geom,
             datetime=f"{year}-{SEASON_START}/{year}-{SEASON_END}",
-            query={"eo:cloud_cover": {"lt": max_cloud}},
+            query={"eo:cloud_cover": {"lte": max_cloud}},
         ).item_collection()
 
         dates = set()
         tiles = set()
         year_baselines = set()
+        year_offsets = set()                                                         
         for it in items:
             dates.add(it.datetime.date())
             tiles.add(str(it.properties.get("grid:code")))
             year_baselines.add(str(it.properties.get("s2:processing_baseline")))
+            year_offsets.add(str(it.properties.get("earthsearch:boa_offset_applied")))  
 
         n_items[max_cloud][year] = len(items)
         n_dates[max_cloud][year] = len(dates)
@@ -49,8 +52,9 @@ for max_cloud in THRESHOLDS:
         if (max_cloud == THRESHOLDS[-1]):
             tiles_by_year[year] = tiles
             baselines[year] = year_baselines
+            offsets[year] = year_offsets                                            
 
-        print("cloud <", max_cloud, "| year", year, "|",
+        print("cloud <=", max_cloud, "| year", year, "|",
               len(items), "items |", len(dates), "dates | tiles:", sorted(tiles))
 
 # ---------------- choose the lowest threshold that works for every year ----------------
@@ -70,6 +74,11 @@ if (chosen == -1):
 else:
     print("Chosen threshold:", chosen)
 
+# ---------------- NEW: print baseline + offset per year ----------------
+print("\nyear | baselines | offset_applied")
+for year in range(FIRST_YEAR, LAST_YEAR + 1):
+    print(year, "|", sorted(baselines[year]), "|", sorted(offsets[year]))
+
 # ---------------- build rows for the CSV ----------------
 rows = []
 for year in range(FIRST_YEAR, LAST_YEAR + 1):
@@ -82,6 +91,7 @@ for year in range(FIRST_YEAR, LAST_YEAR + 1):
     row["chosen_threshold"] = chosen
     row["tiles"] = str(sorted(tiles_by_year[year]))
     row["baselines"] = str(sorted(baselines[year]))
+    row["offset_applied"] = str(sorted(offsets[year]))                               
     rows.append(row)
 
 # ---------------- save ----------------
@@ -92,6 +102,7 @@ for max_cloud in THRESHOLDS:
 fieldnames.append("chosen_threshold")
 fieldnames.append("tiles")
 fieldnames.append("baselines")
+fieldnames.append("offset_applied")                                                  
 
 with open("outputs/data_counts_s2.csv", "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=fieldnames)
