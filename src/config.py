@@ -1,0 +1,19 @@
+# src/config.py - project-wide settings
+
+AOI_PATH = "data/aoi.geojson"
+DEMO_TILE_PATH = "data/demo_tile.geojson"
+
+FIRST_YEAR = 2017
+LAST_YEAR = 2026
+SEASON_START = "06-01"
+SEASON_END = "09-15"
+
+S2_CATALOG = "https://earth-search.aws.element84.com/v1"
+S2_COLLECTION = "sentinel-2-l2a"
+CLOUD_MAX = 20          # tile-level %, chosen from data_counts_s2.csv (>= 11 dates every summer)
+
+S1_CATALOG = "https://planetarycomputer.microsoft.com/api/stac/v1"
+S1_COLLECTION = "sentinel-1-rtc"
+
+CRS = "EPSG:32634"      # UTM zone 34N
+RESOLUTION = 10         # metres
