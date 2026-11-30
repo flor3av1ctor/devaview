@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "AOI Poiana Rusca" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [22.24, 45.64],
+          [22.50, 45.64],
+          [22.50, 45.82],
+          [22.24, 45.82],
+          [22.24, 45.64]
+        ]]
+      }
+    }
+  ]
+}
