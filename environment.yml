@@ -1,0 +1,17 @@
+name: devaview
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5.5
+  - xarray=2026.9.0
+  - rioxarray=0.23.0
+  - odc-stac=0.5.3
+  - pystac-client=0.9.1
+  - planetary-computer=1.0.0
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - statsmodels=0.15.0
+  - matplotlib=3.11.2
+  - pytest=9.2.0
+  - jupyter=1.1.1

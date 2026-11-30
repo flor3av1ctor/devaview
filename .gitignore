@@ -1,0 +1,6 @@
+*.tif
+data/cache/
+outputs/*.tif
+.ipynb_checkpoints/
+__pycache__/
+.env
