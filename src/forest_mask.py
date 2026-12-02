@@ -9,14 +9,14 @@ from odc.stac import load
 from pathlib import Path
 
 
-from config import (DEMO_TILE_PATH, S1_CATALOG, CRS, RESOLUTION)
+from config import (STUDY_TILE_PATH, S1_CATALOG, CRS, RESOLUTION)
 
 WC_COLLECTION = "esa-worldcover"   # ESA WorldCover, 10 m global land cover (on Planetary Computer)
 WC_YEAR = 2020                     # earliest WorldCover year = closest to the start of our study (2017)
 TREE_CLASS = 10                    # WorldCover class 10 = "Tree cover"
 
 # ---------------- STEP 1a choose area ----------------
-with open(DEMO_TILE_PATH) as f:
+with open(STUDY_TILE_PATH) as f:
     gj = json.load(f)
 geom = gj["features"][0]["geometry"]
 bbox = shape(geom).bounds            # (west, south, east, north)
@@ -60,7 +60,7 @@ forest.rio.write_crs(CRS).rio.to_raster(out_dir / "forest_mask.tif")
 commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
 manifest = {
     "source": f"ESA WorldCover {WC_YEAR} (class {TREE_CLASS} = tree cover)",
-    "area": DEMO_TILE_PATH,
+    "area": STUDY_TILE_PATH,
     "forest_percent": round(100 * float(forest.mean()), 2),
     "items": [it.id for it in items],
     "git_commit": commit,

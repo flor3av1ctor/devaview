@@ -2,6 +2,7 @@
 
 AOI_PATH = "data/aoi.geojson"
 DEMO_TILE_PATH = "data/demo_tile.geojson"
+STUDY_TILE_PATH = "data/study_tile.geojson"   # 10 x 10 km, chosen by scan_aoi.py (most forest loss)
 
 FIRST_YEAR = 2017
 LAST_YEAR = 2026

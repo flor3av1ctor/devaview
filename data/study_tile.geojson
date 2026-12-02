@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Study tile 10x10 km (scan_aoi.py, max forest-loss density)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.498,
+              45.639
+            ],
+            [
+              22.629,
+              45.639
+            ],
+            [
+              22.629,
+              45.728
+            ],
+            [
+              22.498,
+              45.728
+            ],
+            [
+              22.498,
+              45.639
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

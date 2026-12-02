@@ -9,12 +9,12 @@ from odc.stac import load
 from pathlib import Path
 
 
-from config import (DEMO_TILE_PATH, SEASON_START, SEASON_END,
+from config import (STUDY_TILE_PATH, SEASON_START, SEASON_END,
                     S1_CATALOG, S1_COLLECTION, S1_ORBIT,CRS,RESOLUTION,
                     FIRST_YEAR, LAST_YEAR)                                   # NEW: years
 
 # ---------------- STEP 1a choose area ----------------
-with open(DEMO_TILE_PATH) as f:
+with open(STUDY_TILE_PATH) as f:
     gj = json.load(f)
 geom = gj["features"][0]["geometry"]
 bbox = shape(geom).bounds            # (west, south, east, north)
@@ -80,7 +80,7 @@ for year in range(FIRST_YEAR, LAST_YEAR + 1):
     manifest = {
         "year": year,
         "orbit": list(S1_ORBIT),
-        "area": DEMO_TILE_PATH,
+        "area": STUDY_TILE_PATH,
         "n_dates": int(ds.sizes["time"]),
         "items": [it.id for it in chosen],
         "git_commit": commit,
