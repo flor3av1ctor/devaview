@@ -12,6 +12,8 @@ S2_CATALOG = "https://earth-search.aws.element84.com/v1"
 S2_COLLECTION = "sentinel-2-l2a"
 CLOUD_MAX = 20          # tile-level %, chosen from data_counts_s2.csv (>= 11 dates every summer)
 
+
+MIN_DATES = 10
 S1_CATALOG = "https://planetarycomputer.microsoft.com/api/stac/v1"
 S1_COLLECTION = "sentinel-1-rtc"
 
