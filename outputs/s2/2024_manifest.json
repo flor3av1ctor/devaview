@@ -1,0 +1,26 @@
+{
+  "year": 2024,
+  "area": "data/demo_tile.geojson",
+  "cloud_max": 20,
+  "n_items": 15,
+  "n_dates": 15,
+  "n_items_offset_removed_by_us": 0,
+  "items": [
+    "S2B_34TFR_20240907_0_L2A",
+    "S2A_34TFR_20240902_0_L2A",
+    "S2A_34TFR_20240823_0_L2A",
+    "S2A_34TFR_20240813_0_L2A",
+    "S2A_34TFR_20240810_0_L2A",
+    "S2B_34TFR_20240808_0_L2A",
+    "S2A_34TFR_20240731_0_L2A",
+    "S2B_34TFR_20240716_0_L2A",
+    "S2A_34TFR_20240714_0_L2A",
+    "S2A_34TFR_20240711_0_L2A",
+    "S2B_34TFR_20240709_0_L2A",
+    "S2B_34TFR_20240706_0_L2A",
+    "S2A_34TFR_20240621_0_L2A",
+    "S2B_34TFR_20240619_0_L2A",
+    "S2B_34TFR_20240616_0_L2A"
+  ],
+  "git_commit": "b74eff9fde1bf7468fb74ddf6ac091eb1c24dab0"
+}

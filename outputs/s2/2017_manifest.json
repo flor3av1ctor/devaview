@@ -1,0 +1,21 @@
+{
+  "year": 2017,
+  "area": "data/demo_tile.geojson",
+  "cloud_max": 20,
+  "n_items": 10,
+  "n_dates": 10,
+  "n_items_offset_removed_by_us": 0,
+  "items": [
+    "S2B_34TFR_20170911_0_L2A",
+    "S2B_34TFR_20170901_0_L2A",
+    "S2A_34TFR_20170827_0_L2A",
+    "S2B_34TFR_20170825_0_L2A",
+    "S2B_34TFR_20170822_0_L2A",
+    "S2B_34TFR_20170815_0_L2A",
+    "S2B_34TFR_20170805_0_L2A",
+    "S2B_34TFR_20170802_0_L2A",
+    "S2B_34TFR_20170723_0_L2A",
+    "S2B_34TFR_20170706_0_L2A"
+  ],
+  "git_commit": "b74eff9fde1bf7468fb74ddf6ac091eb1c24dab0"
+}
