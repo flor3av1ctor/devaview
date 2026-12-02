@@ -16,6 +16,7 @@ CLOUD_MAX = 20          # tile-level %, chosen from data_counts_s2.csv (>= 11 da
 MIN_DATES = 10
 S1_CATALOG = "https://planetarycomputer.microsoft.com/api/stac/v1"
 S1_COLLECTION = "sentinel-1-rtc"
+S1_ORBIT = ("ascending", "102") #chose verified in search_s1
 
 CRS = "EPSG:32634"      # UTM zone 34N
 RESOLUTION = 10         # metres

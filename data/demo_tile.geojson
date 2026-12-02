@@ -3,16 +3,35 @@
   "features": [
     {
       "type": "Feature",
-      "properties": { "name": "Demo tile Poiana Rachitelii" },
+      "properties": {
+        "name": "Demo tile Poiana Rachitelii"
+      },
       "geometry": {
         "type": "Polygon",
-        "coordinates": [[
-          [22.43, 45.71],
-          [22.49, 45.71],
-          [22.49, 45.75],
-          [22.43, 45.75],
-          [22.43, 45.71]
-        ]]
+        "coordinates": [
+          [
+            [
+              22.54,
+              45.71
+            ],
+            [
+              22.6,
+              45.71
+            ],
+            [
+              22.6,
+              45.75
+            ],
+            [
+              22.54,
+              45.75
+            ],
+            [
+              22.54,
+              45.71
+            ]
+          ]
+        ]
       }
     }
   ]
