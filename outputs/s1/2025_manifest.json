@@ -4,7 +4,7 @@
     "ascending",
     "102"
   ],
-  "area": "data/demo_tile.geojson",
+  "area": "data/study_tile.geojson",
   "n_dates": 18,
   "items": [
     "S1C_IW_GRDH_1SDV_20250914T162445_20250914T162510_004123_00831A_rtc",
@@ -35,5 +35,5 @@
     "S1A_IW_GRDH_1SDV_20250604T162606_20250604T162631_059499_rtc",
     "S1A_IW_GRDH_1SDV_20250604T162541_20250604T162606_059499_rtc"
   ],
-  "git_commit": "490e744328c32030994e63c0ef846519db463a21"
+  "git_commit": "465a3d3334f513b57ac965d3253a35f090d8d9e4"
 }

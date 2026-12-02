@@ -1,6 +1,6 @@
 {
   "year": 2018,
-  "area": "data/demo_tile.geojson",
+  "area": "data/study_tile.geojson",
   "cloud_max": 20,
   "n_items": 14,
   "n_dates": 10,
@@ -21,5 +21,5 @@
     "S2A_34TFR_20180703_1_L2A",
     "S2A_34TFR_20180703_0_L2A"
   ],
-  "git_commit": "b74eff9fde1bf7468fb74ddf6ac091eb1c24dab0"
+  "git_commit": "465a3d3334f513b57ac965d3253a35f090d8d9e4"
 }
