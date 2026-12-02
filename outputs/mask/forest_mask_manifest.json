@@ -1,0 +1,9 @@
+{
+  "source": "ESA WorldCover 2020 (class 10 = tree cover)",
+  "area": "data/demo_tile.geojson",
+  "forest_percent": 90.21,
+  "items": [
+    "ESA_WorldCover_10m_2020_v100_N45E021"
+  ],
+  "git_commit": "a80337bb3ec4a0cde44d5f18e8d66a61ba9a5696"
+}
