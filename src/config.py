@@ -20,4 +20,5 @@ S1_COLLECTION = "sentinel-1-rtc"
 S1_ORBIT = ("ascending", "102") #chose verified in search_s1
 
 CRS = "EPSG:32634"      # UTM zone 34N
-RESOLUTION = 10         # metres
+RESOLUTION = 10   
+DROP = -0.3       # NBR drop between two summers that counts as a strong drop
