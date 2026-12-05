@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>map</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">2018</MDI>
+      <MDI key="STATISTICS_MAXIMUM">2026</MDI>
+      <MDI key="STATISTICS_MEAN">2023.3147727273</MDI>
+      <MDI key="STATISTICS_STDDEV">2.2164522450095</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">4.453</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
