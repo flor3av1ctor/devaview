@@ -1,0 +1,70 @@
+{
+  "cv": "GroupKFold(5) on 1 km blocks",
+  "rows": 29127,
+  "loss_rows": 1392,
+  "results": {
+    "dNBR_threshold": {
+      "precision": 0.993,
+      "recall": 0.925,
+      "f1": 0.958,
+      "threshold": -0.3
+    },
+    "RF_S2": {
+      "precision": 0.978,
+      "recall": 1.0,
+      "f1": 0.989,
+      "threshold": 0.25
+    },
+    "RF_S2S1": {
+      "precision": 0.978,
+      "recall": 1.0,
+      "f1": 0.989,
+      "threshold": 0.3
+    }
+  },
+  "thresholds": {
+    "RF_S2": 0.25,
+    "RF_S2S1": 0.3
+  },
+  "mcnemar_cv": {
+    "table": [
+      [
+        29095,
+        1
+      ],
+      [
+        0,
+        31
+      ]
+    ],
+    "p": 1.0
+  },
+  "features": {
+    "RF_S2": [
+      "nbr_prev",
+      "nbr_cur",
+      "dnbr",
+      "ndvi_prev",
+      "ndvi_cur",
+      "dndvi"
+    ],
+    "RF_S2S1": [
+      "nbr_prev",
+      "nbr_cur",
+      "dnbr",
+      "ndvi_prev",
+      "ndvi_cur",
+      "dndvi",
+      "vh_prev",
+      "vh_cur",
+      "dvh",
+      "vv_prev",
+      "vv_cur",
+      "dvv",
+      "ratio_prev",
+      "ratio_cur",
+      "dratio"
+    ]
+  },
+  "git_commit": "712cba0b4a9972c56f433f33852895ca0211ad79"
+}
