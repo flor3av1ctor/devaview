@@ -4,3 +4,6 @@ outputs/*.tif
 .ipynb_checkpoints/
 __pycache__/
 .env
+outputs/models/*.joblib
+*.gpkg-wal
+*.gpkg-shm

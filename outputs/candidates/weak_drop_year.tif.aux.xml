@@ -1,0 +1,30 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>map</Description>
+    <Histograms>
+      <HistItem>
+        <HistMin>2017.555555555556</HistMin>
+        <HistMax>2026.444444444444</HistMax>
+        <BucketCount>9</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>1</Approximate>
+        <HistCounts>111|188|510|184|286|242|381|363|321</HistCounts>
+      </HistItem>
+      <HistItem>
+        <HistMin>2017.555555555556</HistMin>
+        <HistMax>2026.444444444444</HistMax>
+        <BucketCount>9</BucketCount>
+        <IncludeOutOfRange>0</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>1842|2729|7955|2989|6370|4488|6708|7447|4850</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">2018</MDI>
+      <MDI key="STATISTICS_MAXIMUM">2026</MDI>
+      <MDI key="STATISTICS_MEAN">2022.5551368505</MDI>
+      <MDI key="STATISTICS_STDDEV">2.3509401054553</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">4.324</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

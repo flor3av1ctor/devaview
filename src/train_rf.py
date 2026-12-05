@@ -12,15 +12,9 @@ from sklearn.metrics import precision_score, recall_score, f1_score
 from sklearn.inspection import permutation_importance
 from statsmodels.stats.contingency_tables import mcnemar
 
-FEATURES_PATH = "outputs/features.csv"
-OUT_DIR = Path("outputs/models")
-N_FOLDS = 5
-SEED = 42
+from config import FEATURES_PATH, OUT_DIR, N_FOLDS, SEED
 
-S2_COLS = ["nbr_prev", "nbr_cur", "dnbr", "ndvi_prev", "ndvi_cur", "dndvi"]
-S1_COLS = ["vh_prev", "vh_cur", "dvh", "vv_prev", "vv_cur", "dvv", "ratio_prev", "ratio_cur", "dratio"]
-MODELS = {"RF_S2": S2_COLS, "RF_S2S1": S2_COLS + S1_COLS}
-DNBR_THRESHOLD = -0.3          # the simple baseline
+       # the simple baseline
 
 
 def new_rf():
