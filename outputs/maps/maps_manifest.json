@@ -1,0 +1,14 @@
+{
+  "methods": [
+    "dNBR_threshold",
+    "RF_S2",
+    "RF_S2S1"
+  ],
+  "min_mapping_unit_px": 10,
+  "thresholds": {
+    "RF_S2": 0.25,
+    "RF_S2S1": 0.3
+  },
+  "dnbr_threshold": -0.3,
+  "git_commit": "dd2bf04c82167276e27dbf288888ebb7b9527749"
+}
