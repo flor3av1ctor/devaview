@@ -53,7 +53,7 @@ def stratified_ratio(y, x):
         s_y, s_x = yh.var(ddof=1), xh.var(ddof=1)
         s_xy = np.cov(yh, xh, ddof=1)[0, 1]
         var += W ** 2 * (s_y + R ** 2 * s_x - 2 * R * s_xy) / len(yh)
-    return R, np.sqrt(var / X ** 2)
+    return R, np.sqrt(max(var, 0.0) / X ** 2)
 
 
 ref = df["ref_loss"].values.astype(float)
