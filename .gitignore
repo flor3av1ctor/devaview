@@ -7,3 +7,4 @@ __pycache__/
 outputs/models/*.joblib
 *.gpkg-wal
 *.gpkg-shm
+.pytest_cache/
